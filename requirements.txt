@@ -1,0 +1,6 @@
+pyspark
+delta-spark
+azure-functions
+azure-storage-blob
+pyodbc
+pandas
